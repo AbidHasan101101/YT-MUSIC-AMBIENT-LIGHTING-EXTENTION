@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "YouTube Music Ambient Lighting & Glassmorphism",
-  "version": "1.1.2",
+  "version": "1.2.0",
   "description": "Full-window soft dynamic ambient lighting with blurry glassmorphism for YouTube Music.",
   "icons": {
     "16": "icons/icon-16.png",
@@ -25,7 +25,10 @@
     "https://music.youtube.com/*",
     "https://*.ytimg.com/*",
     "https://*.googleusercontent.com/*",
-    "https://*.ggpht.com/*"
+    "https://*.ggpht.com/*",
+    "http://127.0.0.1/*",
+    "http://localhost/*",
+    "https://lrclib.net/*"
   ],
   "content_scripts": [
     {
@@ -34,10 +37,12 @@
       ],
       "css": [
         "src/styles/ambient.css",
-        "src/styles/glassmorphism.css"
+        "src/styles/glassmorphism.css",
+        "src/styles/lyrics.css"
       ],
       "js": [
-        "src/content/ambient-engine.js"
+        "src/content/ambient-engine.js",
+        "src/content/lyrics-engine.js"
       ],
       "run_at": "document_idle"
     }
